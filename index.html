@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO PRINCIPAL -->
+    <title>Sistema para Depósito de Reciclagem e Ferro Velho | Pare de Perder Dinheiro | XLata.site</title>
+
+    <meta
+      name="description"
+      content="O XLata.site é o sistema que para de perder dinheiro no seu depósito. Pesagem rápida, cálculo certo, fornecedor confiando. Teste grátis 7 dias, sem cartão."
+    />
+
+    <meta name="author" content="Rick Costa — XLata.site" />
+
+    <meta
+      name="keywords"
+      content="sistema para depósito de reciclagem, sistema para sucata, sistema para ferro velho, sistema PDV sucata, controle de estoque sucata, programa para reciclagem, programa para depósito de materiais recicláveis, sistema para compra de sucata, PDV para reciclagem, gestão de ferro velho, xlata, parar de perder dinheiro"
+    />
+
+    <meta name="robots" content="index, follow" />
+
+    <link rel="canonical" href="https://xlata.site/" />
+
+    <!-- OPEN GRAPH (Facebook, WhatsApp, LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Sistema para Depósito de Reciclagem | Pare de Perder Dinheiro | XLata.site"
+    />
+    <meta
+      property="og:description"
+      content="O XLata.site é o sistema que para de perder dinheiro no seu depósito. Pesagem rápida, cálculo certo, fornecedor confiando. 130+ depósitos já usam."
+    />
+    <meta property="og:image" content="/lovable-uploads/CAPAXLATA.png" />
+    <meta property="og:url" content="https://xlata.site/" />
+    <meta property="og:site_name" content="XLata.site" />
+    <meta property="og:locale" content="pt_BR" />
+
+    <!-- TWITTER CARD -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Sistema para Depósito de Reciclagem | Pare de Perder Dinheiro | XLata.site"
+    />
+    <meta
+      name="twitter:description"
+      content="O XLata.site é o sistema que para de perder dinheiro no seu depósito. 130+ depósitos já usam. Teste grátis 7 dias."
+    />
+    <meta name="twitter:image" content="/lovable-uploads/CAPAXLATA.png" />
+
+    <!-- MOBILE / PWA -->
+    <meta name="theme-color" content="#10B981" />
+    <meta name="application-name" content="XLata — Sistema para Reciclagem e Sucata" />
+    <meta name="apple-mobile-web-app-title" content="XLata.site" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- Preconnects para performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://oxawvjcckmbevjztyfgp.supabase.co" />
+
+    <!-- FAVICON (mantido conforme pedido) -->
+    <link rel="icon" href="/lovable-uploads/xlata.site_logotipo.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/lovable-uploads/xlata.site_logotipo.png" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <!-- JSON-LD (SEO AVANÇADO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "XLata.site",
+      "alternateName": "XLata - Sistema para Depósito de Reciclagem",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "O XLata.site é o sistema que para de perder dinheiro no seu depósito de reciclagem. Pesagem rápida, cálculo certo, fornecedor confiando. 130+ depósitos já usam.",
+      "url": "https://xlata.site/",
+      "image": "https://xlata.site/lovable-uploads/CAPAXLATA.png",
+      "offers": {
+        "@type": "Offer",
+        "price": "97.90",
+        "priceCurrency": "BRL",
+        "description": "Plano Promocional - 3 primeiros meses"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5",
+        "reviewCount": "130"
+      },
+      "creator": {
+        "@type": "Person",
+        "name": "Rick Costa"
+      }
+    }
+    </script>
+
+    <!-- Impressora Térmica -->
+    <script src="https://cdn.jsdelivr.net/npm/qz-tray/qz-tray.js"></script>
+
+    <!-- Google Ads Tag Global -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17214693640"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      gtag("js", new Date());
+      gtag("config", "AW-17214693640");
+
+      // Conversão dinâmica
+      window.triggerXlataConversion = function () {
+        gtag("event", "conversion", {
+          send_to: "AW-17214693640/EQVvCOyWq4oZEK6n0rsq",
+          event_callback: () => console.log("🔁 Conversão registrada (Google Ads)")
+        });
+      };
+    </script>
+    
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <!-- Scripts principais -->
+    
+    <script>
+      // Bloqueia botão direito
+      document.addEventListener('contextmenu', e => e.preventDefault());
+
+      // Bloqueia F12, Ctrl+Shift+I/J/C, Ctrl+U, Ctrl+S
+      document.addEventListener('keydown', function (e) {
+        const key = e.key.toLowerCase();
+        if (
+          e.key === 'F12' ||
+          (e.ctrlKey && key === 'u') ||
+          (e.ctrlKey && key === 's') ||
+          (e.ctrlKey && e.shiftKey && ['i', 'j', 'c'].includes(key))
+        ) {
+          e.preventDefault();
+        }
+      });
+
+      // Bloqueia clique com botão do meio e direito
+      document.addEventListener('mousedown', function (e) {
+        if (e.button === 1 || e.button === 2) e.preventDefault();
+      });
+    </script>
+    
+    
+    <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
